@@ -1,1 +1,1 @@
-# Mini-Max-Sum-algo
+# Mini-Max-Sum-algo This program calculates the minimum and maximum sums of four out of five integers in a list. It does this by summing all numbers, then subtracting the largest for the minimum sum and subtracting the smallest for the maximum sum, and prints both values.
